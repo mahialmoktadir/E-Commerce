@@ -35,18 +35,6 @@
                     <label class="block mb-1 font-medium">Upload Image</label>
                     <input type="file" name="image" class="w-full border rounded px-3 py-2" required>
                 </div>
-
-                <div class="mb-4">
-                    <label class="block mb-1 font-medium">Rating</label>
-                    <input type="number" name="rating" min="1" max="5"
-                        class="w-full border rounded px-3 py-2" value="5">
-                </div>
-
-                <div class="mb-4">
-                    <label class="block mb-1 font-medium">Reviews Count</label>
-                    <input type="number" name="reviews_count" class="w-full border rounded px-3 py-2" value="0">
-                </div>
-
                 <button type="submit" class="w-full bg-cyan-500 text-white py-2 rounded-lg hover:bg-cyan-600">Add
                     Product</button>
             </form>
