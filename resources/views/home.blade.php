@@ -53,7 +53,7 @@
                             class="w-full h-48 object-cover">
                         <div class="p-4">
                             <h4 class="font-semibold">{{ $product->name }}</h4>
-                            <p class="text-cyan-600 font-bold">${{ $product->price }}</p>
+                            <p class="text-cyan-600 font-bold">{{ $product->price }} TK</p>
                             <div class="mt-4 flex space-x-2">
                                 <form action="{{ route('payment.show', $product->id) }}" method="GET">
                                     @csrf

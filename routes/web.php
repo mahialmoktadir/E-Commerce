@@ -30,7 +30,7 @@ Route::prefix('admin')->group(function() {
     Route::get('/products', [ProductController::class, 'index'])->name('admin.products.index');
     Route::get('/products/create', [ProductController::class, 'create'])->name('admin.products.create');
     Route::post('/products/store', [ProductController::class, 'store'])->name('admin.products.store');
-    Route::resource('/orders', OrderController::class)->only(['index','update','destroy']);
+    Route::delete('/admin/products/bulk-delete', [ProductController::class, 'bulkDelete'])->name('admin.products.bulkDelete');
     Route::get('/users', [UserController::class, 'index'])->name('users.index');
 
     Route::post('/logout', [AuthController::class,'logout'])->name('admin.logout');
