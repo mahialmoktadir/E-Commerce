@@ -1,4 +1,3 @@
-<!-- resources/views/admin/home.blade.php -->
 <!DOCTYPE html>
 <html lang="en">
 

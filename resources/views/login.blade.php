@@ -46,7 +46,7 @@
             <div class="flex-grow border-t border-gray-300"></div> <span class="mx-3 text-gray-500 text-sm">OR</span>
             <div class="flex-grow border-t border-gray-300"></div>
         </div>
-        
+
         <div class="space-y-3"> <button
                 class="w-full flex items-center justify-center border border-gray-300 py-2 rounded-lg hover:bg-gray-50">
                 <img src="https://img.icons8.com/color/24/google-logo.png" alt="Google" class="mr-2"> Login with
@@ -56,7 +56,7 @@
                 with Facebook </button> </div>
         <p class="text-center text-sm text-gray-600 mt-6">
             Don’t have an account?
-            <a href="{{ route('signup') }}" class="text-cyan-500 font-medium hover:underline">Sign Up</a>
+            <a href="{{ route('register') }}" class="text-cyan-500 font-medium hover:underline">Sign Up</a>
         </p>
     </div>
 

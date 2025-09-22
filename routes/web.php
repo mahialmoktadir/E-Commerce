@@ -17,7 +17,6 @@ Route::get('/', function () {
     return view('welcome');
 });
 Route::view('/login', 'login')->name('login');
-Route::view('/signup', 'signup')->name('signup');
 Route::get('/search', [ProductController::class, 'search'])->name('products.search');
 Route::get('/', [ProductController::class, 'home'])->name('home');
 Route::get('/products/{id}', [ProductController::class, 'show'])->name('products.show');
@@ -42,11 +41,11 @@ Route::prefix('admin')->group(function() {
     Route::post('/login', [AuthController::class,'login'])->name('admin.login.submit');
     Route::get('/register', [AuthController::class,'showRegisterForm'])->name('admin.register');
     Route::post('/register', [AuthController::class,'register'])->name('admin.register.submit');
-    Route::middleware('auth:admin')->group(function() {
-            Route::get('/home', function() {
-                    return view('admin.home');
-                })->name('admin.home');
-            });
+    // Route::middleware('auth:admin')->group(function() {
+    //         Route::get('/home', function() {
+    //                 return view('admin.home');
+    //             })->name('admin.home');
+    //         });
         });
 
 Route::get('/register', [RegisterController::class, 'showRegistrationForm'])->name('register');

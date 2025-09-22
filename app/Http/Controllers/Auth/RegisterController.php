@@ -11,7 +11,7 @@ class RegisterController extends Controller
 {
     public function showRegistrationForm()
     {
-        return view('auth.register'); // তোমার signup blade page এখানে
+        return view('register');
     }
 
     public function register(Request $request)
